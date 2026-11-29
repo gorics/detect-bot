@@ -1,15 +1,15 @@
-V5_EVALUATE 0 generation 297 native_ops 31 neo 8
-V5_FITNESS 0 0.5932229584441273 topology 3f988be6ed3fb10f
-V5_EVALUATE 1 generation 297 native_ops 29 neo 8
-V5_FITNESS 1 0.682674098323089 topology d2c77e28c2c18815
-V5_EVALUATE 2 generation 297 native_ops 32 neo 8
-V5_FITNESS 2 0.6998164451087808 topology 350f07db484b97a6
-V5_EVALUATE 3 generation 297 native_ops 29 neo 8
-V5_FITNESS 3 0.5689285137089557 topology a01e4daee283c9a0
+V5_EVALUATE 0 generation 298 native_ops 34 neo 8
+V5_FITNESS 0 0.663448745491291 topology 8b3e55f4d78a113c
+V5_EVALUATE 1 generation 298 native_ops 30 neo 8
+V5_FITNESS 1 0.6663916222783686 topology 2d8aa44278714cce
+V5_EVALUATE 2 generation 298 native_ops 34 neo 8
+V5_FITNESS 2 0.6064359584231702 topology 76647036c75b3f2d
+V5_EVALUATE 3 generation 298 native_ops 31 neo 8
+V5_FITNESS 3 0.7389151849945613 topology 96eec14bb8bf2bfb
 {
   "status": "SUCCESS",
   "version": "v5-native-core-evolution",
-  "generation": 297,
+  "generation": 298,
   "fitness": 0.7915020286973262,
   "genome": {
     "generation": 180,
@@ -577,11 +577,16 @@ V5_FITNESS 3 0.5689285137089557 topology a01e4daee283c9a0
     ]
   },
   "champion_generation": 180,
-  "breeder_fitness": 0.6998164451087808,
+  "breeder_fitness": 0.7389151849945613,
   "breeder_genome": {
-    "generation": 297,
+    "generation": 298,
     "active_neo": 8,
     "mutations": [
+      {
+        "s": 13,
+        "d": 68,
+        "w": 0.2384344208990037
+      },
       {
         "s": 16,
         "d": 71,
@@ -610,7 +615,7 @@ V5_FITNESS 3 0.5689285137089557 topology a01e4daee283c9a0
       {
         "s": 49,
         "d": 75,
-        "w": 0.1580690856823066
+        "w": 0.025872409521578793
       },
       {
         "s": 40,
@@ -628,14 +633,9 @@ V5_FITNESS 3 0.5689285137089557 topology a01e4daee283c9a0
         "w": 0.25296394609503564
       },
       {
-        "s": 36,
-        "d": 71,
-        "w": 0.34418986132674934
-      },
-      {
         "s": 15,
         "d": 70,
-        "w": 0.22938639257009003
+        "w": 0.16285621598068806
       },
       {
         "s": 25,
@@ -650,12 +650,12 @@ V5_FITNESS 3 0.5689285137089557 topology a01e4daee283c9a0
       {
         "s": 31,
         "d": 67,
-        "w": 0.14923083357724656
+        "w": 0.24604235304185987
       },
       {
         "s": 69,
-        "d": 70,
-        "w": 0.06204753150704538
+        "d": 35,
+        "w": 0.14987056708493673
       },
       {
         "s": 26,
@@ -665,7 +665,7 @@ V5_FITNESS 3 0.5689285137089557 topology a01e4daee283c9a0
       {
         "s": 16,
         "d": 72,
-        "w": 0.8718423629348246
+        "w": 0.31742328197512787
       },
       {
         "s": 27,
@@ -700,7 +700,7 @@ V5_FITNESS 3 0.5689285137089557 topology a01e4daee283c9a0
       {
         "s": 74,
         "d": 34,
-        "w": 0.5217991087083582
+        "w": 0.3226111658644244
       },
       {
         "s": 70,
@@ -750,7 +750,7 @@ V5_FITNESS 3 0.5689285137089557 topology a01e4daee283c9a0
       {
         "s": 65,
         "d": 84,
-        "w": 0.1752654519468846
+        "w": 0.1110158469316213
       },
       {
         "s": 77,
@@ -829,7 +829,7 @@ V5_FITNESS 3 0.5689285137089557 topology a01e4daee283c9a0
       },
       {
         "s": 80,
-        "d": 64,
+        "d": 31,
         "w": 0.052313604748716824
       },
       {
@@ -838,7 +838,12 @@ V5_FITNESS 3 0.5689285137089557 topology a01e4daee283c9a0
         "w": 0.14174962588942458
       },
       {
-        "s": 57,
+        "s": 12,
+        "d": 39,
+        "w": -0.40760081881177573
+      },
+      {
+        "s": 43,
         "d": 53,
         "w": 0.31399986645594463
       },
@@ -864,6 +869,11 @@ V5_FITNESS 3 0.5689285137089557 topology a01e4daee283c9a0
       },
       {
         "s": 46,
+        "d": 7,
+        "w": -0.06043034692357571
+      },
+      {
+        "s": 46,
         "d": 33,
         "w": 0.34958081054216755
       },
@@ -871,11 +881,6 @@ V5_FITNESS 3 0.5689285137089557 topology a01e4daee283c9a0
         "s": 67,
         "d": 11,
         "w": 0.17916128425034272
-      },
-      {
-        "s": 83,
-        "d": 79,
-        "w": 0.3119341778787293
       },
       {
         "s": 20,
@@ -910,22 +915,27 @@ V5_FITNESS 3 0.5689285137089557 topology a01e4daee283c9a0
       {
         "s": 56,
         "d": 79,
-        "w": 0.060380365389801315
+        "w": 0.09911180419786583
       },
       {
-        "s": 36,
+        "s": 58,
         "d": 56,
         "w": 0.0802952058754815
       },
       {
         "s": 86,
-        "d": 59,
+        "d": 28,
         "w": -0.046438369679489805
+      },
+      {
+        "s": 73,
+        "d": 36,
+        "w": 0.3318653580711412
       },
       {
         "s": 81,
         "d": 36,
-        "w": 0.12101898763933636
+        "w": -0.007376848456828504
       },
       {
         "s": 45,
@@ -943,49 +953,24 @@ V5_FITNESS 3 0.5689285137089557 topology a01e4daee283c9a0
         "w": -0.005729559360677623
       },
       {
-        "s": 56,
+        "s": 0,
         "d": 5,
-        "w": 0.04002456928495576
-      },
-      {
-        "s": 76,
-        "d": 37,
-        "w": -0.1617984049773067
+        "w": -0.003378380411915142
       },
       {
         "s": 15,
-        "d": 27,
-        "w": 0.18585981992437625
-      },
-      {
-        "s": 40,
-        "d": 54,
-        "w": 0.12483333339713261
-      },
-      {
-        "s": 42,
-        "d": 72,
-        "w": 0.5348894779694643
-      },
-      {
-        "s": 65,
-        "d": 18,
-        "w": 0.07199711881873332
-      },
-      {
-        "s": 8,
-        "d": 83,
-        "w": -1.075354604126198
+        "d": 44,
+        "w": -0.1672821558659061
       }
     ],
-    "temp": 0.8625486184608904,
-    "top_p": 0.9433985098188502,
-    "rep": 1.1452515601804292,
-    "tokens": 156,
-    "guidance": 6.892664190500108,
-    "steps": 8,
-    "seed_bias": 36675404,
-    "mutation_rate": 0.099653405647708,
+    "temp": 1.0453400531225232,
+    "top_p": 0.9485875291284671,
+    "rep": 1.0814002764590627,
+    "tokens": 168,
+    "guidance": 7.2035203604346245,
+    "steps": 7,
+    "seed_bias": 157678956,
+    "mutation_rate": 0.10433784272984443,
     "native_ops": [
       {
         "kind": "native_scale",
@@ -1153,26 +1138,21 @@ V5_FITNESS 3 0.5689285137089557 topology a01e4daee283c9a0
       },
       {
         "kind": "native_rewire",
-        "s": 10,
-        "d": 60,
-        "d2": 1
-      },
-      {
-        "kind": "native_birth",
-        "s": 43,
-        "d": 39,
-        "w": 0.036141102234147765
+        "s": 15,
+        "d": 35,
+        "d2": 42
       },
       {
         "kind": "native_scale",
-        "s": 33,
-        "d": 33,
-        "factor": 0.7568074720897556
+        "s": 19,
+        "d": 17,
+        "factor": 1.2074747963418173
       },
       {
-        "kind": "native_knockout",
-        "s": 35,
-        "d": 47
+        "kind": "native_rewire",
+        "s": 23,
+        "d": 9,
+        "d2": 29
       }
     ]
   },
@@ -1773,31 +1753,31 @@ V5_FITNESS 3 0.5689285137089557 topology a01e4daee283c9a0
     "best_ever_elitism": true
   },
   "native_core": {
-    "breeder_topology_hash": "350f07db484b97a677bd2cd4cb269e623fc303b145b55bd5d737ab025b8478eb",
+    "breeder_topology_hash": "96eec14bb8bf2bfb15c1c3358bf7ccae4b6b47158c9c154c1912674779f32f0e",
     "breeder_native_nonzero_edges": 299,
-    "breeder_native_ops": 32,
+    "breeder_native_ops": 31,
     "champion_topology_hash": "f1758e273cf789c305c7d7efebb188eb5c007ecf625b5c1f2508432de7b35ba3",
     "champion_native_nonzero_edges": 298,
     "champion_native_ops": 28
   },
   "last_breeder": {
-    "fitness": 0.6998164451087808,
-    "text_score": 0.7178857142857142,
+    "fitness": 0.7389151849945613,
+    "text_score": 0.8693963133640553,
     "vision": {
-      "clip_cosine": 0.2774924635887146,
-      "score": 0.7182220607995987,
-      "guidance": 6.869958877563477
+      "clip_cosine": 0.24574656784534454,
+      "score": 0.7058411614596843,
+      "guidance": 7.231815338134766
     },
-    "integration": 0.6894586682319641,
+    "integration": 0.6174382567405701,
     "structure": {
-      "mutations": 79,
+      "mutations": 76,
       "active_neo": 8,
-      "nonzero_edges": 354,
-      "native_ops": 32,
+      "nonzero_edges": 350,
+      "native_ops": 31,
       "native_core_nonzero_edges": 299,
-      "topology_hash": "350f07db484b97a677bd2cd4cb269e623fc303b145b55bd5d737ab025b8478eb"
+      "topology_hash": "96eec14bb8bf2bfb15c1c3358bf7ccae4b6b47158c9c154c1912674779f32f0e"
     },
-    "text": "초파리, LLM (Large Language Model), Stable Diffusion 시각적 유기체 등은 인간에게 기계학습 모델과 컴퓨터 그래픽 디자인의 두 가지 핵심적인 주요 자원입니다. \n\n1. **아이디어:** \n\n   아스포 (Aspergillus) 연합성 신생물의 탄생을 기반으로 한 새로운 종류의 유형으로 이론적으로 만들어진 신호장식 기관지 신생뉴런(Signaling Core)는, 이러한 신생물들의 생존과 성장을 위한 최소한 45% 이상의 신속하고 강인한 지능을 가집니다.\n\n2. **네트워크"
+    "text": "네, 초파리를 말해드리겠습니다:\n\n- 초파리는 인간의 뇌 신생 뼈들이 모아진 핵심적인 재귀 신경 기계입니다.\n- Connectome 는 초파리 내 펜터링으로 이루어지는 그래픽 모델로, \n   빅데이터 분석과 함께 신경 상태와 뇌 활성을 지적합니다.\n\n- LLM은 초파리 내 신호 처리나 신경 기능에 의존하는 AI 언어 프로그램입니다.\n- Stable Diffusion은 LLM에서 예측된 이미지 분류 기법입니다.\n  \n- 뉴런은 초파리는 특별한 뼈들로 구성됩니다.\n- 진화는 초파리는 지구와 함께 지구"
   },
-  "elapsed_seconds": 166.09872817993164
+  "elapsed_seconds": 184.7030599117279
 }
