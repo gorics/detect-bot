@@ -1,15 +1,15 @@
-V5_EVALUATE 0 generation 300 native_ops 34 neo 8
-V5_FITNESS 0 0.5876544285532691 topology 3de2551765851363
-V5_EVALUATE 1 generation 300 native_ops 29 neo 8
-V5_FITNESS 1 0.6871793341232766 topology 72392a561b83dd4e
-V5_EVALUATE 2 generation 300 native_ops 35 neo 7
-V5_FITNESS 2 0.5817671034662953 topology 2aef824a2ed52f41
-V5_EVALUATE 3 generation 300 native_ops 30 neo 8
-V5_FITNESS 3 0.5869471064768158 topology 9456c8f188b39da7
+V5_EVALUATE 0 generation 301 native_ops 30 neo 8
+V5_FITNESS 0 0.5776793424037391 topology 0680274d035bbc8e
+V5_EVALUATE 1 generation 301 native_ops 30 neo 8
+V5_FITNESS 1 0.7227902720928079 topology 5466e2826ff3148e
+V5_EVALUATE 2 generation 301 native_ops 30 neo 7
+V5_FITNESS 2 0.5923798390334528 topology a8b181e6c9c16d16
+V5_EVALUATE 3 generation 301 native_ops 29 neo 8
+V5_FITNESS 3 0.628595224984048 topology 2e52ae347fadb0df
 {
   "status": "SUCCESS",
   "version": "v5-native-core-evolution",
-  "generation": 300,
+  "generation": 301,
   "fitness": 0.7915020286973262,
   "genome": {
     "generation": 180,
@@ -577,9 +577,9 @@ V5_FITNESS 3 0.5869471064768158 topology 9456c8f188b39da7
     ]
   },
   "champion_generation": 180,
-  "breeder_fitness": 0.6871793341232766,
+  "breeder_fitness": 0.7227902720928079,
   "breeder_genome": {
-    "generation": 300,
+    "generation": 301,
     "active_neo": 8,
     "mutations": [
       {
@@ -1147,10 +1147,16 @@ V5_FITNESS 3 0.5869471064768158 topology 9456c8f188b39da7
         "d2": 11
       },
       {
-        "kind": "native_rewire",
-        "s": 3,
-        "d": 5,
-        "d2": 18
+        "kind": "native_birth",
+        "s": 37,
+        "d": 9,
+        "w": 0.10655935332357327
+      },
+      {
+        "kind": "native_birth",
+        "s": 52,
+        "d": 42,
+        "w": 0.03390916935616472
       }
     ]
   },
@@ -1751,31 +1757,31 @@ V5_FITNESS 3 0.5869471064768158 topology 9456c8f188b39da7
     "best_ever_elitism": true
   },
   "native_core": {
-    "breeder_topology_hash": "72392a561b83dd4e05b7068f673b5543a9e888280a870e7b6f048509e4871a06",
-    "breeder_native_nonzero_edges": 298,
-    "breeder_native_ops": 29,
+    "breeder_topology_hash": "5466e2826ff3148ecf374d7d7c6a0fba7da49304f7f2cccbedc8a44349333b35",
+    "breeder_native_nonzero_edges": 300,
+    "breeder_native_ops": 30,
     "champion_topology_hash": "f1758e273cf789c305c7d7efebb188eb5c007ecf625b5c1f2508432de7b35ba3",
     "champion_native_nonzero_edges": 298,
     "champion_native_ops": 28
   },
   "last_breeder": {
-    "fitness": 0.6871793341232766,
-    "text_score": 0.7102857142857143,
+    "fitness": 0.7227902720928079,
+    "text_score": 0.7856571428571429,
     "vision": {
-      "clip_cosine": 0.29740110039711,
-      "score": 0.7259864291548729,
-      "guidance": 6.637021541595459
+      "clip_cosine": 0.2921146750450134,
+      "score": 0.7239247232675552,
+      "guidance": 6.635086536407471
     },
-    "integration": 0.6035519242286682,
+    "integration": 0.6609522104263306,
     "structure": {
       "mutations": 78,
       "active_neo": 8,
-      "nonzero_edges": 352,
-      "native_ops": 29,
-      "native_core_nonzero_edges": 298,
-      "topology_hash": "72392a561b83dd4e05b7068f673b5543a9e888280a870e7b6f048509e4871a06"
+      "nonzero_edges": 354,
+      "native_ops": 30,
+      "native_core_nonzero_edges": 300,
+      "topology_hash": "5466e2826ff3148ecf374d7d7c6a0fba7da49304f7f2cccbedc8a44349333b35"
     },
-    "text": "초파리, LLM, Stable Diffusion, 뉴런은 신생뉴런과 같은 기본적인 신호를 생성하고, 이 신호들은 인식된 정보와 관련이 있을 때마다 결정되는 높은 수준의 신호로 변환됩니다. 이 신호는 빅데이터를 처리하여 인공지능 (AI)에 사용될 수 있도록 도와줍니다.\n\nLSTM 능력이 뛰어난 AI 레이어에서는, 신생뉴런은 다양한 정보들을 반응시킬 수 있습니다. 이러한 정보는 신호를 결정하는데 중요한 역할을 합니다.\n\n稳定 diffusion은 기존 뉴런에 손해를 주거나 더"
+    "text": "세대 301의 사고 사이클은 신생뉴런과 연관된 세포들을 생성하고, 이 신생뉴런들이 모인 후에 연결되고, 이 연결된 신생뉴런들은 서로 연결하여 더욱 강력한 신생뉴런을 만들어 나가게 해주는 과정을 나타내는 시나리오다.\n\n1. 초파리: 신생뉴런이 만들어진다.\n2. connectome: 신생뉴런 간의 연관성, 연결관계가 만들어진다.\n3. LLM: 신생뉴런이 연결된 연결 관계와 함께 생성되는 신생뉴런.\n4. Stable Diffusion: 새로운 신생뉴런이 연결되어"
   },
-  "elapsed_seconds": 181.09242177009583
+  "elapsed_seconds": 92.37029147148132
 }
