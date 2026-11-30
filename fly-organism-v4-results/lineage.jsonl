@@ -287,3 +287,4 @@
 {"generation": 299, "breeder_fitness": 0.6991084669371143, "champion_fitness": 0.7915020286973262, "improved": false, "breeder_hash": "06a52a40c94800abcc2b4f9a2e1fb48d94ed3ac43f00d4390ad44062ab225b40", "native_ops": 33}
 {"generation": 300, "breeder_fitness": 0.6871793341232766, "champion_fitness": 0.7915020286973262, "improved": false, "breeder_hash": "72392a561b83dd4e05b7068f673b5543a9e888280a870e7b6f048509e4871a06", "native_ops": 29}
 {"generation": 301, "breeder_fitness": 0.7227902720928079, "champion_fitness": 0.7915020286973262, "improved": false, "breeder_hash": "5466e2826ff3148ecf374d7d7c6a0fba7da49304f7f2cccbedc8a44349333b35", "native_ops": 30}
+{"generation": 302, "breeder_fitness": 0.681257752197892, "champion_fitness": 0.7915020286973262, "improved": false, "breeder_hash": "8e1262ca05fb4e0c1cc2a1f406f0eacf6f8282d9a55cfac072d6ef2bf3d31edc", "native_ops": 33}

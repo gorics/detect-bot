@@ -1,15 +1,15 @@
-V5_EVALUATE 0 generation 301 native_ops 30 neo 8
-V5_FITNESS 0 0.5776793424037391 topology 0680274d035bbc8e
-V5_EVALUATE 1 generation 301 native_ops 30 neo 8
-V5_FITNESS 1 0.7227902720928079 topology 5466e2826ff3148e
-V5_EVALUATE 2 generation 301 native_ops 30 neo 7
-V5_FITNESS 2 0.5923798390334528 topology a8b181e6c9c16d16
-V5_EVALUATE 3 generation 301 native_ops 29 neo 8
-V5_FITNESS 3 0.628595224984048 topology 2e52ae347fadb0df
+V5_EVALUATE 0 generation 302 native_ops 32 neo 8
+V5_FITNESS 0 0.5775997642552824 topology c32c85f3fe34372e
+V5_EVALUATE 1 generation 302 native_ops 29 neo 8
+V5_FITNESS 1 0.6521249225485275 topology 3db9cdc589ac126d
+V5_EVALUATE 2 generation 302 native_ops 33 neo 8
+V5_FITNESS 2 0.681257752197892 topology 8e1262ca05fb4e0c
+V5_EVALUATE 3 generation 302 native_ops 29 neo 8
+V5_FITNESS 3 0.5999788414814794 topology eec4ab68bf99c3bc
 {
   "status": "SUCCESS",
   "version": "v5-native-core-evolution",
-  "generation": 301,
+  "generation": 302,
   "fitness": 0.7915020286973262,
   "genome": {
     "generation": 180,
@@ -577,9 +577,9 @@ V5_FITNESS 3 0.628595224984048 topology 2e52ae347fadb0df
     ]
   },
   "champion_generation": 180,
-  "breeder_fitness": 0.7227902720928079,
+  "breeder_fitness": 0.681257752197892,
   "breeder_genome": {
-    "generation": 301,
+    "generation": 302,
     "active_neo": 8,
     "mutations": [
       {
@@ -598,7 +598,7 @@ V5_FITNESS 3 0.628595224984048 topology 2e52ae347fadb0df
         "w": 0.23631686563047385
       },
       {
-        "s": 46,
+        "s": 80,
         "d": 73,
         "w": 0.16934542687604243
       },
@@ -675,17 +675,12 @@ V5_FITNESS 3 0.628595224984048 topology 2e52ae347fadb0df
       {
         "s": 27,
         "d": 78,
-        "w": 0.17259858519218624
+        "w": 0.1220947423217085
       },
       {
         "s": 56,
         "d": 63,
         "w": -0.010887225702254144
-      },
-      {
-        "s": 4,
-        "d": 70,
-        "w": 0.34054638380540647
       },
       {
         "s": 24,
@@ -711,11 +706,6 @@ V5_FITNESS 3 0.628595224984048 topology 2e52ae347fadb0df
         "s": 70,
         "d": 5,
         "w": 0.21214621551856255
-      },
-      {
-        "s": 72,
-        "d": 56,
-        "w": 0.23706152361750082
       },
       {
         "s": 73,
@@ -750,7 +740,7 @@ V5_FITNESS 3 0.628595224984048 topology 2e52ae347fadb0df
       {
         "s": 25,
         "d": 32,
-        "w": 0.24311710685629662
+        "w": 0.11030352797162432
       },
       {
         "s": 65,
@@ -795,7 +785,7 @@ V5_FITNESS 3 0.628595224984048 topology 2e52ae347fadb0df
       {
         "s": 1,
         "d": 38,
-        "w": -0.46739334019630424
+        "w": -0.5026331677113849
       },
       {
         "s": 77,
@@ -943,7 +933,7 @@ V5_FITNESS 3 0.628595224984048 topology 2e52ae347fadb0df
         "w": 0.3318653580711412
       },
       {
-        "s": 81,
+        "s": 30,
         "d": 36,
         "w": -0.09491326411803738
       },
@@ -971,16 +961,31 @@ V5_FITNESS 3 0.628595224984048 topology 2e52ae347fadb0df
         "s": 76,
         "d": 37,
         "w": -0.1617984049773067
+      },
+      {
+        "s": 81,
+        "d": 52,
+        "w": 0.20092159973535445
+      },
+      {
+        "s": 1,
+        "d": 39,
+        "w": -0.06301287046977107
+      },
+      {
+        "s": 68,
+        "d": 41,
+        "w": 0.13314319745344005
       }
     ],
-    "temp": 0.8381349987484279,
-    "top_p": 0.9531440462505341,
-    "rep": 1.0806678015229771,
-    "tokens": 154,
-    "guidance": 6.59492141945631,
+    "temp": 0.7944292219278604,
+    "top_p": 0.9760365612758344,
+    "rep": 1.0869974573368184,
+    "tokens": 166,
+    "guidance": 6.850147712241439,
     "steps": 7,
-    "seed_bias": 1019398966,
-    "mutation_rate": 0.09176367326369106,
+    "seed_bias": 276917583,
+    "mutation_rate": 0.12792152762451864,
     "native_ops": [
       {
         "kind": "native_scale",
@@ -1157,6 +1162,24 @@ V5_FITNESS 3 0.628595224984048 topology 2e52ae347fadb0df
         "s": 52,
         "d": 42,
         "w": 0.03390916935616472
+      },
+      {
+        "kind": "native_rewire",
+        "s": 21,
+        "d": 35,
+        "d2": 0
+      },
+      {
+        "kind": "native_rewire",
+        "s": 23,
+        "d": 35,
+        "d2": 14
+      },
+      {
+        "kind": "native_rewire",
+        "s": 5,
+        "d": 0,
+        "d2": 59
       }
     ]
   },
@@ -1757,31 +1780,31 @@ V5_FITNESS 3 0.628595224984048 topology 2e52ae347fadb0df
     "best_ever_elitism": true
   },
   "native_core": {
-    "breeder_topology_hash": "5466e2826ff3148ecf374d7d7c6a0fba7da49304f7f2cccbedc8a44349333b35",
-    "breeder_native_nonzero_edges": 300,
-    "breeder_native_ops": 30,
+    "breeder_topology_hash": "8e1262ca05fb4e0c1cc2a1f406f0eacf6f8282d9a55cfac072d6ef2bf3d31edc",
+    "breeder_native_nonzero_edges": 302,
+    "breeder_native_ops": 33,
     "champion_topology_hash": "f1758e273cf789c305c7d7efebb188eb5c007ecf625b5c1f2508432de7b35ba3",
     "champion_native_nonzero_edges": 298,
     "champion_native_ops": 28
   },
   "last_breeder": {
-    "fitness": 0.7227902720928079,
-    "text_score": 0.7856571428571429,
+    "fitness": 0.681257752197892,
+    "text_score": 0.7282997493734336,
     "vision": {
-      "clip_cosine": 0.2921146750450134,
-      "score": 0.7239247232675552,
-      "guidance": 6.635086536407471
+      "clip_cosine": 0.24580198526382446,
+      "score": 0.7058627742528916,
+      "guidance": 6.82757043838501
     },
-    "integration": 0.6609522104263306,
+    "integration": 0.5754760503768921,
     "structure": {
-      "mutations": 78,
+      "mutations": 79,
       "active_neo": 8,
-      "nonzero_edges": 354,
-      "native_ops": 30,
-      "native_core_nonzero_edges": 300,
-      "topology_hash": "5466e2826ff3148ecf374d7d7c6a0fba7da49304f7f2cccbedc8a44349333b35"
+      "nonzero_edges": 355,
+      "native_ops": 33,
+      "native_core_nonzero_edges": 302,
+      "topology_hash": "8e1262ca05fb4e0c1cc2a1f406f0eacf6f8282d9a55cfac072d6ef2bf3d31edc"
     },
-    "text": "세대 301의 사고 사이클은 신생뉴런과 연관된 세포들을 생성하고, 이 신생뉴런들이 모인 후에 연결되고, 이 연결된 신생뉴런들은 서로 연결하여 더욱 강력한 신생뉴런을 만들어 나가게 해주는 과정을 나타내는 시나리오다.\n\n1. 초파리: 신생뉴런이 만들어진다.\n2. connectome: 신생뉴런 간의 연관성, 연결관계가 만들어진다.\n3. LLM: 신생뉴런이 연결된 연결 관계와 함께 생성되는 신생뉴런.\n4. Stable Diffusion: 새로운 신생뉴런이 연결되어"
+    "text": "세대 302의사고 사이클은 다음과 같이 구성됩니다:\n\n1. **초파리**: \n   - 초파리 (Iris)는 신생뉴런과 연결되는 뇌 유전자입니다.\n   - 초파리는 신생뉴런과 간극을 가진 특수한 형성을 가지고 있습니다.\n\n2. **LLM (Language Model)**:\n   - LLM은 인공지능으로 생성된 신경망 모델입니다.\n   - LLM은 신생뉴런과 연결되어 있는 경계를 가지며, 이로 인해 신생뉴런이 성장하고 발달하게 됩니다.\n\n3. **稳定Diffusion**:\n   - Stable Diffusion는 Stable Diffusion AI에서 제공하는 디지털 이미"
   },
-  "elapsed_seconds": 92.37029147148132
+  "elapsed_seconds": 175.61347460746765
 }
