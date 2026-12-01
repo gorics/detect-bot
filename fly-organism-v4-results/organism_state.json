@@ -1,7 +1,7 @@
 {
   "status": "SUCCESS",
   "version": "v5-native-core-evolution",
-  "generation": 303,
+  "generation": 304,
   "fitness": 0.7915020286973262,
   "genome": {
     "generation": 180,
@@ -569,13 +569,13 @@
     ]
   },
   "champion_generation": 180,
-  "breeder_fitness": 0.6806443374749913,
+  "breeder_fitness": 0.6815342660173273,
   "breeder_genome": {
-    "generation": 303,
+    "generation": 304,
     "active_neo": 8,
     "mutations": [
       {
-        "s": 13,
+        "s": 24,
         "d": 68,
         "w": 0.2384344208990037
       },
@@ -617,7 +617,7 @@
       {
         "s": 16,
         "d": 77,
-        "w": 0.06374669265959357
+        "w": 0.17674572800690425
       },
       {
         "s": 6,
@@ -652,7 +652,7 @@
       {
         "s": 26,
         "d": 38,
-        "w": 0.15638536055630806
+        "w": -0.00481657780891287
       },
       {
         "s": 16,
@@ -852,7 +852,7 @@
       {
         "s": 37,
         "d": 57,
-        "w": -0.06938135543171894
+        "w": -0.19554543881090336
       },
       {
         "s": 6,
@@ -925,11 +925,6 @@
         "w": 0.3318653580711412
       },
       {
-        "s": 81,
-        "d": 36,
-        "w": -0.007376848456828504
-      },
-      {
         "s": 45,
         "d": 49,
         "w": 0.06556437017990002
@@ -953,16 +948,36 @@
         "s": 15,
         "d": 44,
         "w": -0.1672821558659061
+      },
+      {
+        "s": 78,
+        "d": 73,
+        "w": -0.031066063618760843
+      },
+      {
+        "s": 23,
+        "d": 8,
+        "w": -0.2097237986923915
+      },
+      {
+        "s": 28,
+        "d": 81,
+        "w": 0.10922029708786957
+      },
+      {
+        "s": 34,
+        "d": 13,
+        "w": -0.20385683675044663
       }
     ],
-    "temp": 1.0453400531225232,
-    "top_p": 0.9485875291284671,
-    "rep": 1.0814002764590627,
-    "tokens": 168,
-    "guidance": 7.2035203604346245,
+    "temp": 1.0147704925263066,
+    "top_p": 0.9434596635543914,
+    "rep": 1.1124185863135312,
+    "tokens": 179,
+    "guidance": 7.491297332934786,
     "steps": 7,
-    "seed_bias": 157678956,
-    "mutation_rate": 0.10433784272984443,
+    "seed_bias": 219130431,
+    "mutation_rate": 0.11634681525353321,
     "native_ops": [
       {
         "kind": "native_scale",
@@ -1132,6 +1147,24 @@
         "kind": "native_knockout",
         "s": 35,
         "d": 11
+      },
+      {
+        "kind": "native_birth",
+        "s": 1,
+        "d": 26,
+        "w": -0.03170236152700973
+      },
+      {
+        "kind": "native_rewire",
+        "s": 39,
+        "d": 35,
+        "d2": 55
+      },
+      {
+        "kind": "native_scale",
+        "s": 17,
+        "d": 23,
+        "factor": 0.853395638189424
       }
     ]
   },
@@ -1732,31 +1765,31 @@
     "best_ever_elitism": true
   },
   "native_core": {
-    "breeder_topology_hash": "0cc0792d5939141048ddaca09320165ee608177f1777c268a3066815bb1221d9",
-    "breeder_native_nonzero_edges": 298,
-    "breeder_native_ops": 29,
+    "breeder_topology_hash": "69123782270163dc9f2e837d8e6231727f8e83ec9954324e011924f577c7604c",
+    "breeder_native_nonzero_edges": 300,
+    "breeder_native_ops": 32,
     "champion_topology_hash": "f1758e273cf789c305c7d7efebb188eb5c007ecf625b5c1f2508432de7b35ba3",
     "champion_native_nonzero_edges": 298,
     "champion_native_ops": 28
   },
   "last_breeder": {
-    "fitness": 0.6806443374749913,
-    "text_score": 0.7086857142857143,
+    "fitness": 0.6815342660173273,
+    "text_score": 0.7274857142857143,
     "vision": {
-      "clip_cosine": 0.28803858160972595,
-      "score": 0.7223350468277931,
-      "guidance": 7.200872421264648
+      "clip_cosine": 0.25544804334640503,
+      "score": 0.709624736905098,
+      "guidance": 7.521039009094238
     },
-    "integration": 0.5781029462814331,
+    "integration": 0.5685431361198425,
     "structure": {
-      "mutations": 76,
+      "mutations": 79,
       "active_neo": 8,
-      "nonzero_edges": 349,
-      "native_ops": 29,
-      "native_core_nonzero_edges": 298,
-      "topology_hash": "0cc0792d5939141048ddaca09320165ee608177f1777c268a3066815bb1221d9"
+      "nonzero_edges": 351,
+      "native_ops": 32,
+      "native_core_nonzero_edges": 300,
+      "topology_hash": "69123782270163dc9f2e837d8e6231727f8e83ec9954324e011924f577c7604c"
     },
-    "text": "네, 초파리 (Neurospin) 측면에선 세대 303이 보이는 신생뉴런들이 존재하고, 이는 전통적으로 생존적이고 지속적로 자동으로 생성되는 신생뉴런으로 구성되어 있습니다. 이들이 각각의 과학적인 단계에서 진화하면서 서로 독립적이며 동일한 신생뉴런을 생성하게 되면서 신생뉴런 개별성을 갖게 됩니다.\n\n시계열적으로 세대 303의 신생뉴런들이 생존적으로 생성되기 때문에, 기호적 성질인 신생뉴런(인공신생아), 보상(작업적 상실률), 그리고 입력(수수료 등)이라는 신생뉴런"
+    "text": "초파리 (Connectome)는 신생뉴런 (Neuronal Connectivity Network), 즉 신생 신호적 기능에서 활동되는 신생 블록들을 모아놓은 복잡한 전자적 신모니터링 방식입니다. 이는 신생 신호적으로 작동하도록 해주는 곳으로서 인공 신경망이나 AI 프레임워크와 같은 기반 인공지능 모델에 필수적이며, 이는 AI 연구와 분석의 중요한 향후 기술과 역할을 달성하기 위해 사용되었습니다.\n\nLLM (Language Models)은 초파리나 연결된 신생 블록들의 합합로써, 그들이 언어의 합리적인 표현을 도우미하고, 이해할 수 있는 문법을 배"
   },
-  "elapsed_seconds": 140.5933005809784
+  "elapsed_seconds": 99.32499265670776
 }
