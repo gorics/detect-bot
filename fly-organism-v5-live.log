@@ -1,15 +1,15 @@
-V5_EVALUATE 0 generation 308 native_ops 40 neo 8
-V5_FITNESS 0 0.6366613000179511 topology 2ec9ce061c4a1721
-V5_EVALUATE 1 generation 308 native_ops 29 neo 8
-V5_FITNESS 1 0.6856728804377545 topology 6572bb1eccc39c5c
-V5_EVALUATE 2 generation 308 native_ops 42 neo 8
-V5_FITNESS 2 0.6052167866078286 topology c50571769e4598f9
-V5_EVALUATE 3 generation 308 native_ops 31 neo 8
-V5_FITNESS 3 0.6192524177172164 topology 99ae7df5a1855896
+V5_EVALUATE 0 generation 309 native_ops 31 neo 8
+V5_FITNESS 0 0.6607597414634322 topology a49c23cd38c4f6fd
+V5_EVALUATE 1 generation 309 native_ops 31 neo 8
+V5_FITNESS 1 0.5876998273425365 topology 1a2c168b9f5c503a
+V5_EVALUATE 2 generation 309 native_ops 30 neo 8
+V5_FITNESS 2 0.6038503498620306 topology 5029db3110ac9d40
+V5_EVALUATE 3 generation 309 native_ops 29 neo 8
+V5_FITNESS 3 0.7408979237250108 topology 357bd48e473b144a
 {
   "status": "SUCCESS",
   "version": "v5-native-core-evolution",
-  "generation": 308,
+  "generation": 309,
   "fitness": 0.7915020286973262,
   "genome": {
     "generation": 180,
@@ -577,9 +577,9 @@ V5_FITNESS 3 0.6192524177172164 topology 99ae7df5a1855896
     ]
   },
   "champion_generation": 180,
-  "breeder_fitness": 0.6856728804377545,
+  "breeder_fitness": 0.7408979237250108,
   "breeder_genome": {
-    "generation": 308,
+    "generation": 309,
     "active_neo": 8,
     "mutations": [
       {
@@ -615,7 +615,7 @@ V5_FITNESS 3 0.6192524177172164 topology 99ae7df5a1855896
       {
         "s": 49,
         "d": 75,
-        "w": 0.1580690856823066
+        "w": 0.025872409521578793
       },
       {
         "s": 40,
@@ -631,11 +631,6 @@ V5_FITNESS 3 0.6192524177172164 topology 99ae7df5a1855896
         "s": 6,
         "d": 68,
         "w": 0.25296394609503564
-      },
-      {
-        "s": 36,
-        "d": 71,
-        "w": 0.34418986132674934
       },
       {
         "s": 15,
@@ -659,8 +654,8 @@ V5_FITNESS 3 0.6192524177172164 topology 99ae7df5a1855896
       },
       {
         "s": 69,
-        "d": 70,
-        "w": 0.06204753150704538
+        "d": 35,
+        "w": 0.14987056708493673
       },
       {
         "s": 26,
@@ -705,7 +700,7 @@ V5_FITNESS 3 0.6192524177172164 topology 99ae7df5a1855896
       {
         "s": 74,
         "d": 34,
-        "w": 0.5217991087083582
+        "w": 0.3226111658644244
       },
       {
         "s": 70,
@@ -755,7 +750,7 @@ V5_FITNESS 3 0.6192524177172164 topology 99ae7df5a1855896
       {
         "s": 65,
         "d": 84,
-        "w": 0.1752654519468846
+        "w": 0.1110158469316213
       },
       {
         "s": 77,
@@ -834,7 +829,7 @@ V5_FITNESS 3 0.6192524177172164 topology 99ae7df5a1855896
       },
       {
         "s": 80,
-        "d": 64,
+        "d": 31,
         "w": 0.052313604748716824
       },
       {
@@ -848,7 +843,7 @@ V5_FITNESS 3 0.6192524177172164 topology 99ae7df5a1855896
         "w": -0.40760081881177573
       },
       {
-        "s": 57,
+        "s": 43,
         "d": 53,
         "w": 0.31399986645594463
       },
@@ -888,11 +883,6 @@ V5_FITNESS 3 0.6192524177172164 topology 99ae7df5a1855896
         "w": 0.17916128425034272
       },
       {
-        "s": 83,
-        "d": 79,
-        "w": 0.3119341778787293
-      },
-      {
         "s": 20,
         "d": 72,
         "w": 0.005459912539621534
@@ -925,7 +915,7 @@ V5_FITNESS 3 0.6192524177172164 topology 99ae7df5a1855896
       {
         "s": 56,
         "d": 79,
-        "w": 0.060380365389801315
+        "w": 0.09911180419786583
       },
       {
         "s": 58,
@@ -934,7 +924,7 @@ V5_FITNESS 3 0.6192524177172164 topology 99ae7df5a1855896
       },
       {
         "s": 86,
-        "d": 59,
+        "d": 28,
         "w": -0.046438369679489805
       },
       {
@@ -945,7 +935,7 @@ V5_FITNESS 3 0.6192524177172164 topology 99ae7df5a1855896
       {
         "s": 81,
         "d": 36,
-        "w": -0.09491326411803738
+        "w": -0.007376848456828504
       },
       {
         "s": 45,
@@ -968,19 +958,19 @@ V5_FITNESS 3 0.6192524177172164 topology 99ae7df5a1855896
         "w": -0.003378380411915142
       },
       {
-        "s": 76,
-        "d": 37,
-        "w": -0.1617984049773067
+        "s": 15,
+        "d": 44,
+        "w": -0.1672821558659061
       }
     ],
-    "temp": 0.8381349987484279,
-    "top_p": 0.9531440462505341,
-    "rep": 1.0806678015229771,
-    "tokens": 154,
-    "guidance": 6.59492141945631,
+    "temp": 1.0453400531225232,
+    "top_p": 0.9485875291284671,
+    "rep": 1.0814002764590627,
+    "tokens": 168,
+    "guidance": 7.2035203604346245,
     "steps": 7,
-    "seed_bias": 1019398966,
-    "mutation_rate": 0.09176367326369106,
+    "seed_bias": 157678956,
+    "mutation_rate": 0.10433784272984443,
     "native_ops": [
       {
         "kind": "native_scale",
@@ -1147,10 +1137,10 @@ V5_FITNESS 3 0.6192524177172164 topology 99ae7df5a1855896
         "d2": 11
       },
       {
-        "kind": "native_rewire",
-        "s": 23,
-        "d": 23,
-        "d2": 10
+        "kind": "native_birth",
+        "s": 42,
+        "d": 47,
+        "w": -0.02644116291855698
       }
     ]
   },
@@ -1751,31 +1741,31 @@ V5_FITNESS 3 0.6192524177172164 topology 99ae7df5a1855896
     "best_ever_elitism": true
   },
   "native_core": {
-    "breeder_topology_hash": "6572bb1eccc39c5caa0ed09d3d962e6056f9f85e9d1690e9e70d2224f0c208ea",
-    "breeder_native_nonzero_edges": 298,
+    "breeder_topology_hash": "357bd48e473b144a8ba31471907b4e9c98ca435c826dc71510450437a7156c51",
+    "breeder_native_nonzero_edges": 300,
     "breeder_native_ops": 29,
     "champion_topology_hash": "f1758e273cf789c305c7d7efebb188eb5c007ecf625b5c1f2508432de7b35ba3",
     "champion_native_nonzero_edges": 298,
     "champion_native_ops": 28
   },
   "last_breeder": {
-    "fitness": 0.6856728804377545,
-    "text_score": 0.7074857142857143,
+    "fitness": 0.7408979237250108,
+    "text_score": 0.8638426065162907,
     "vision": {
-      "clip_cosine": 0.24167057871818542,
-      "score": 0.7042515257000923,
-      "guidance": 6.605610370635986
+      "clip_cosine": 0.2661246955394745,
+      "score": 0.713788631260395,
+      "guidance": 7.213156223297119
     },
-    "integration": 0.6627222895622253,
+    "integration": 0.6215729117393494,
     "structure": {
-      "mutations": 78,
+      "mutations": 76,
       "active_neo": 8,
-      "nonzero_edges": 352,
+      "nonzero_edges": 351,
       "native_ops": 29,
-      "native_core_nonzero_edges": 298,
-      "topology_hash": "6572bb1eccc39c5caa0ed09d3d962e6056f9f85e9d1690e9e70d2224f0c208ea"
+      "native_core_nonzero_edges": 300,
+      "topology_hash": "357bd48e473b144a8ba31471907b4e9c98ca435c826dc71510450437a7156c51"
     },
-    "text": "네, 저는 초파리 연결함수, LLM 언어모델, Stable Diffusion 시각화 모델 중 한 가지를 공유하고 싶어요. 하지만 이 질문에 대해 더 세밀한 정보를 제공해 주실 수 있나요? \n\n아래는 기본적인 신생 뉴런 간의 신뢰 관계를 기반으로 한 가중된 신생뉴런의 계산 유기체를 나타낼 예정입니다:\n\n1. **뉴런**: \n   - A = 8\n\n2. **구조변이**: \n   - B = 78\n\n3. **전력**:\n   - C = A × B\n\n4. **우선순위 계"
+    "text": "1) 신생뉴런과 진화: 초파리, connectome은 신생뉴런을 관리하는 기능이며, 이것은 LLM의 학습에 필수적인 요소로서 인공지능 성장 과정의 중간 단계에서 중요한 역할을 합니다.\n\n2) 학습 반응 시스템 (LSTM / GRU)와 연결망: 이들은 뉴런의 연관성을 표현하고, 이러한 연관성을 이용하여 신생뉴런을 효과적으로 학습시키는 역할을 합니다.\n\n3) 보상 구조: 신생뉴런의 이동 방향에 대한 정확한 결정은 신생뉴런에게 뇌가 보상 시스템을 사용하여 결정되는 결과와 동일하게"
   },
-  "elapsed_seconds": 178.3149333000183
+  "elapsed_seconds": 112.16035032272339
 }
